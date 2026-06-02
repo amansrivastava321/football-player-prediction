@@ -1,0 +1,55 @@
+1.https://www.nielsen.com/insights/2018/fan-favorite-the-global-popularity-of-football-is-rising/
+https://www.footballhistory.org/
+https://www.cs.mcgill.ca/~rwest/wikispeedia/wpcd/wp/f/Football_%2528soccer%2529.htm
+https://www.football-stadiums.co.uk/articles/football-formations/
+https://ieeexplore.ieee.org/document/9721908
+
+formation:
+2.https://en.wikipedia.org/wiki/Formation_(association_football)#:~:text=Formations%20are%20described%20by%20categorising,four%20midfielders%2C%20and%20two%20forwards.
+
+football intro:
+https://the18.com/en/soccer-learning/soccer-positions-explained-names-numbers-and-roles
+
+player attributes definition:
+https://arxiv.org/pdf/2206.13246.pdf#:~:text=The%20SOFIFA%20data%20provides%20profile,as%20shown%20in%20Table%204.
+https://medium.com/@ofirmagdaci/football-insights-from-fifa-data-what-comes-and-goes-with-age-2c4636bc99d1
+https://www.fifplay.com/fifa-22-player-attributes/
+
+EDA:
+https://rpubs.com/ambanirs/841180
+https://bdaisey.github.io/fifa/
+https://gist.github.com/tejashinde/a929d613f83a49ba099249089a910c10
+https://towardsdatascience.com/exploratory-data-analysis-8fc1cb20fd15
+
+DATA:
+https://medium.com/analytics-vidhya/extract-football-soccer-data-in-r-with-zero-r-experience-bee36287ad37
+https://www.fifplay.com/fifa-22-player-attributes/
+Working dataset for fifa 22 which has been taken from sofifa
+https://www.kaggle.com/datasets/bryanb/fifa-player-stats-database?resource=download
+
+methodology:
+https://hwllp.cpa/wp-content/uploads/2021/04/Solving-Business-Issues-Using-Data-Analytics-Flow-Chart-1.pdf
+preprocessing:
+https://www.v7labs.com/blog/data-preprocessing-guide
+https://www.naukri.com/learning/articles/handling-categorical-variables-with-one-hot-encoding/
+https://www.analyticsvidhya.com/blog/2020/04/feature-scaling-machine-learning-normalization-standardization/
+https://towardsai.net/p/machine-learning/what-is-an-ml-model
+https://regenerativetoday.com/precision-recall-and-f-score-concepts-in-details/
+
+Decision tree:
+https://www.lucidchart.com/pages/decision-tree
+Random forest:
+https://www.section.io/engineering-education/introduction-to-random-forest-in-machine-learning/
+Knn:
+https://www.ibm.com/uk-en/topics/knn
+SVM:
+https://monkeylearn.com/blog/introduction-to-support-vector-machines-svm/
+XGboost:
+https://www.nvidia.com/en-us/glossary/data-science/xgboost/
+Logistic regression:
+https://www.ibm.com/uk-en/topics/logistic-regression
+Neural network:
+https://www.ibm.com/topics/neural-networks
+
+result:
+manager data: https://www.givemesport.com/87975199-ferguson-guardiola-klopp-which-manager-has-the-best-win-percentage
